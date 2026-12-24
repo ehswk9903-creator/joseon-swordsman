@@ -1,7 +1,5 @@
 # 조선검객 키우기
 
-한국풍 도트 방치형 게임입니다. 개발 중인 시험판이라 내용이 바뀌거나 기록이 초기화될 수 있습니다.
+방치형 도트 RPG 시험판입니다. 만든이 머터르도사
 
-- `index.html`: 화면
-- `core.js`: 게임 규칙. 맨 위의 `RATE`가 개발 기간 배율이며 출시할 때 1로 바꿉니다.
-- `art/`, `bgm_*.js`: 그림과 음악
+https://ehswk9903-creator.github.io/joseon-swordsman/
